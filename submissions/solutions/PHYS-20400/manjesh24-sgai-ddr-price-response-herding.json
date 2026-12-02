@@ -283,5 +283,6 @@
     ]
   },
   "artifact_file": "artifacts/manjesh24-sgai-ddr-price-response-herding/results.json",
-  "proof_file": "artifacts/manjesh24-sgai-ddr-price-response-herding/Proof.lean"
+  "proof_file": "artifacts/manjesh24-sgai-ddr-price-response-herding/Proof.lean",
+  "paper": "artifacts/manjesh24-sgai-ddr-price-response-herding/paper.md"
 }
